@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=QuickShot
+Comment=Capture, annotate and export screenshot evidence
+Exec=quickshot-linux %f
+Icon=com.quickshot.app
+Terminal=false
+Categories=Graphics;Utility;
+MimeType=image/png;image/jpeg;image/tiff;
+StartupNotify=true

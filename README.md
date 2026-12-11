@@ -1,8 +1,13 @@
 # QuickShot
 
-QuickShot is a native macOS app for capturing screenshots, adding editable arrows, boxes and text, and exporting images or printable PDF attachments. It was designed for validation engineers preparing protocol evidence.
+QuickShot is an open-source screenshot and annotation app for macOS and Linux. Capture a screenshot, add editable arrows, boxes and text, and export a PNG or printable PDF. Images and annotations stay on your device.
 
-## Build and run
+## Build from source
+
+- [macOS build guide](#macos)
+- [Linux build guide](platforms/linux/README.md)
+
+## macOS
 
 Install Apple's Command Line Tools on macOS. The build targets macOS 13 or later and was verified on Apple silicon running macOS 27.0.1. The build uses the Swift compiler and macOS tools, with no third-party packages.
 
@@ -11,7 +16,7 @@ Install Apple's Command Line Tools on macOS. The build targets macOS 13 or later
 open dist/Quickshot.app
 ```
 
-The script builds for the Mac running it and uses ad-hoc signing for local development. It does not create a Developer ID-signed or notarized download.
+The script builds for the Mac running it and ad-hoc signs the local app.
 
 ## Use
 

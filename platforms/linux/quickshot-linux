@@ -1,0 +1,10 @@
+#!/bin/sh
+set -eu
+
+launcher_dir=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
+if [ -d "$launcher_dir/quickshot_linux" ]; then
+    module_root=$launcher_dir
+else
+    module_root=/usr/lib/quickshot-linux
+fi
+PYTHONPATH="$module_root" exec /usr/bin/python3 -m quickshot_linux "$@"
